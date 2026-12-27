@@ -1,0 +1,1262 @@
+^SAMPLE = GSM989827
+!Sample_title = age 67y 1001
+!Sample_geo_accession = GSM989827
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1001
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 67
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8492612
+cg14008030	0.5059164
+cg12045430	0.07258962
+cg20826792	0.1869608
+cg00381604	0.03680283
+cg20253340	0.661391
+cg21870274	0.7778914
+cg03130891	0.1195382
+cg24335620	0.782193
+cg16162899	0.9051262
+cg17149495	0.6499155
+cg22802167	0.9070864
+cg24669183	0.8228676
+cg17308840	0.3721364
+cg17866181	0.9376134
+cg24159721	0.1504964
+cg15174812	0.182073
+cg08477687	0.4222331
+cg00034556	0.2000739
+cg00645010	0.1091231
+!sample_table_end
+^SAMPLE = GSM989828
+!Sample_title = age 89y 1002
+!Sample_geo_accession = GSM989828
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1002
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 89
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8974344
+cg14008030	0.4768423
+cg12045430	0.07901996
+cg20826792	0.2282006
+cg00381604	0.05316081
+cg20253340	0.5450652
+cg21870274	0.7764069
+cg03130891	0.06393842
+cg24335620	0.7878904
+cg16162899	0.9136282
+cg17149495	0.8240662
+cg22802167	0.9023222
+cg24669183	0.7753558
+cg17308840	0.3703155
+cg17866181	0.9184517
+cg24159721	0.1529789
+cg15174812	0.188199
+cg08477687	0.526108
+cg00034556	0.2663721
+cg00645010	0.1417419
+!sample_table_end
+^SAMPLE = GSM989829
+!Sample_title = age 66y 1003
+!Sample_geo_accession = GSM989829
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1003
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 66
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.7515956
+cg14008030	0.4872455
+cg12045430	0.08923009
+cg20826792	0.2376605
+cg00381604	0.04558843
+cg20253340	0.5603054
+cg21870274	0.7742335
+cg03130891	0.1132791
+cg24335620	0.7888959
+cg16162899	0.9143478
+cg17149495	0.8395858
+cg22802167	0.8731351
+cg24669183	0.828006
+cg17308840	0.348578
+cg17866181	0.9090841
+cg24159721	0.1774882
+cg15174812	0.1736202
+cg08477687	0.407747
+cg00034556	0.2242415
+cg00645010	0.1208172
+!sample_table_end
+^SAMPLE = GSM989830
+!Sample_title = age 64y 1004
+!Sample_geo_accession = GSM989830
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1004
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 64
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8713133
+cg14008030	0.4666917
+cg12045430	0.0766664
+cg20826792	0.2536236
+cg00381604	0.03282399
+cg20253340	0.5099039
+cg21870274	0.7725031
+cg03130891	0.06716295
+cg24335620	0.8000814
+cg16162899	0.8823082
+cg17149495	0.8111364
+cg22802167	0.8871297
+cg24669183	0.8001151
+cg17308840	0.4258212
+cg17866181	0.8962001
+cg24159721	0.2014535
+cg15174812	0.1874541
+cg08477687	0.3439281
+cg00034556	0.2708561
+cg00645010	0.1436838
+!sample_table_end
+^SAMPLE = GSM989831
+!Sample_title = age 62y 1005
+!Sample_geo_accession = GSM989831
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1005
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 62
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.7757033
+cg14008030	0.4902549
+cg12045430	0.0799859
+cg20826792	0.2204044
+cg00381604	0.0358037
+cg20253340	0.5498473
+cg21870274	0.7303447
+cg03130891	0.131637
+cg24335620	0.7591714
+cg16162899	0.9027832
+cg17149495	0.8667674
+cg22802167	0.9438379
+cg24669183	0.8244202
+cg17308840	0.3695158
+cg17866181	0.9028035
+cg24159721	0.1985564
+cg15174812	0.158498
+cg08477687	0.4178368
+cg00034556	0.2620165
+cg00645010	0.1217189
+!sample_table_end
+^SAMPLE = GSM989832
+!Sample_title = age 87y 1006
+!Sample_geo_accession = GSM989832
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1006
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 87
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.9053829
+cg14008030	0.5368306
+cg12045430	0.09614153
+cg20826792	0.22979
+cg00381604	0.01833498
+cg20253340	0.5891843
+cg21870274	0.7109283
+cg03130891	0.05972953
+cg24335620	0.739557
+cg16162899	0.8598346
+cg17149495	0.8932098
+cg22802167	0.9376814
+cg24669183	0.7871602
+cg17308840	0.3147153
+cg17866181	0.9307042
+cg24159721	0.1609051
+cg15174812	0.1691216
+cg08477687	0.5363015
+cg00034556	0.3002951
+cg00645010	0.1493069
+!sample_table_end
+^SAMPLE = GSM989833
+!Sample_title = age 73y 1007
+!Sample_geo_accession = GSM989833
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1007
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 73
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: M
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8093414
+cg14008030	0.5130631
+cg12045430	0.08469333
+cg20826792	0.2217505
+cg00381604	0.04659117
+cg20253340	0.6325919
+cg21870274	0.7702361
+cg03130891	0.06632078
+cg24335620	0.7942967
+cg16162899	0.9219202
+cg17149495	0.8003188
+cg22802167	0.8962474
+cg24669183	0.8072225
+cg17308840	0.2633724
+cg17866181	0.9221043
+cg24159721	0.1858387
+cg15174812	0.1922985
+cg08477687	0.6056016
+cg00034556	0.3182159
+cg00645010	0.1994896
+!sample_table_end
+^SAMPLE = GSM989834
+!Sample_title = age 75y 1008
+!Sample_geo_accession = GSM989834
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1008
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 75
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8310565
+cg14008030	0.5176713
+cg12045430	0.08497825
+cg20826792	0.2648027
+cg00381604	0.04557183
+cg20253340	0.6028571
+cg21870274	0.7757485
+cg03130891	0.07182782
+cg24335620	0.7011634
+cg16162899	0.871826
+cg17149495	0.8409409
+cg22802167	0.8796859
+cg24669183	0.8007657
+cg17308840	0.4033107
+cg17866181	0.9286552
+cg24159721	0.1708187
+cg15174812	0.1731195
+cg08477687	0.5239761
+cg00034556	0.2492356
+cg00645010	0.1389167
+!sample_table_end
+^SAMPLE = GSM989835
+!Sample_title = age 73y 1009
+!Sample_geo_accession = GSM989835
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1009
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 73
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.7857252
+cg14008030	0.5262909
+cg12045430	0.07628395
+cg20826792	0.1985769
+cg00381604	0.04997982
+cg20253340	0.6178209
+cg21870274	0.7394294
+cg03130891	0.04232747
+cg24335620	0.8577693
+cg16162899	0.8845344
+cg17149495	0.8296251
+cg22802167	0.9358863
+cg24669183	0.7928416
+cg17308840	0.3831859
+cg17866181	0.9030403
+cg24159721	0.180173
+cg15174812	0.1625865
+cg08477687	0.4538144
+cg00034556	0.2657485
+cg00645010	0.1397246
+!sample_table_end
+^SAMPLE = GSM989836
+!Sample_title = age 83y 1010
+!Sample_geo_accession = GSM989836
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1010
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 83
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8510402
+cg14008030	0.4821472
+cg12045430	0.08878408
+cg20826792	0.2488892
+cg00381604	0.046218
+cg20253340	0.5030783
+cg21870274	0.7170302
+cg03130891	0.03213713
+cg24335620	0.7464862
+cg16162899	0.8799111
+cg17149495	0.8798747
+cg22802167	0.9322614
+cg24669183	0.7910129
+cg17308840	0.3306659
+cg17866181	0.9175025
+cg24159721	0.1849236
+cg15174812	0.1832294
+cg08477687	0.5097897
+cg00034556	0.2832386
+cg00645010	0.1868666
+!sample_table_end
+^SAMPLE = GSM989837
+!Sample_title = age 82y 1011
+!Sample_geo_accession = GSM989837
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1011
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 82
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: M
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.832002
+cg14008030	0.5463738
+cg12045430	0.06794525
+cg20826792	0.2480597
+cg00381604	0.04347572
+cg20253340	0.4933958
+cg21870274	0.6903211
+cg03130891	0
+cg24335620	0.8357626
+cg16162899	0.9056295
+cg17149495	0.8266528
+cg22802167	0.9095294
+cg24669183	0.7908025
+cg17308840	0.2715263
+cg17866181	0.9133048
+cg24159721	0.1614781
+cg15174812	0.1650828
+cg08477687	0.38282
+cg00034556	0.2723882
+cg00645010	0.114228
+!sample_table_end
+^SAMPLE = GSM989838
+!Sample_title = age 48y 1012
+!Sample_geo_accession = GSM989838
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1012
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 48
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: M
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.7825453
+cg14008030	0.5286193
+cg12045430	0.0405264
+cg20826792	0.2094925
+cg00381604	0.02065156
+cg20253340	0.4994941
+cg21870274	0.7589279
+cg03130891	0.07530586
+cg24335620	0.7589682
+cg16162899	0.8296849
+cg17149495	0.816227
+cg22802167	0.9275904
+cg24669183	0.8421476
+cg17308840	0.3569861
+cg17866181	0.9524958
+cg24159721	0.1664895
+cg15174812	0.1610125
+cg08477687	0.2854888
+cg00034556	0.2846288
+cg00645010	0.115813
+!sample_table_end
+^SAMPLE = GSM989839
+!Sample_title = age 77y 1013
+!Sample_geo_accession = GSM989839
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1013
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 77
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8506032
+cg14008030	0.5467991
+cg12045430	0.09855283
+cg20826792	0.2516813
+cg00381604	0.03883168
+cg20253340	0.6135022
+cg21870274	0.7412577
+cg03130891	0.1276128
+cg24335620	0.7582028
+cg16162899	0.8980554
+cg17149495	0.7501093
+cg22802167	0.9216298
+cg24669183	0.7952933
+cg17308840	0.3704115
+cg17866181	0.8963568
+cg24159721	0.1433924
+cg15174812	0.1448962
+cg08477687	0.2052378
+cg00034556	0.2137465
+cg00645010	0.08794374
+!sample_table_end
+^SAMPLE = GSM989840
+!Sample_title = age 54y 1014
+!Sample_geo_accession = GSM989840
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1014
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 54
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.7861204
+cg14008030	0.4985936
+cg12045430	0.08420035
+cg20826792	0.2666002
+cg00381604	0.03691546
+cg20253340	0.5019362
+cg21870274	0.7628906
+cg03130891	0.0417739
+cg24335620	0.7604547
+cg16162899	0.9094998
+cg17149495	0.8700173
+cg22802167	0.9116405
+cg24669183	0.7801796
+cg17308840	0.3795613
+cg17866181	0.932771
+cg24159721	0.1589952
+cg15174812	0.1634318
+cg08477687	0.1023231
+cg00034556	0.2534131
+cg00645010	0.1026325
+!sample_table_end
+^SAMPLE = GSM989841
+!Sample_title = age 63y 1015
+!Sample_geo_accession = GSM989841
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1015
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 63
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8664697
+cg14008030	0.4972111
+cg12045430	0.09142748
+cg20826792	0.2820442
+cg00381604	0.04852213
+cg20253340	0.6415052
+cg21870274	0.7713222
+cg03130891	0.03325254
+cg24335620	0.7307433
+cg16162899	0.8996524
+cg17149495	0.8855279
+cg22802167	0.916461
+cg24669183	0.7917171
+cg17308840	0.3551697
+cg17866181	0.9281937
+cg24159721	0.1688651
+cg15174812	0.1785446
+cg08477687	0.4372268
+cg00034556	0.297648
+cg00645010	0.1567256
+!sample_table_end
+^SAMPLE = GSM989842
+!Sample_title = age 71y 1016
+!Sample_geo_accession = GSM989842
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1016
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 71
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: M
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.871573
+cg14008030	0.5301755
+cg12045430	0.08820087
+cg20826792	0.3017675
+cg00381604	0.0506153
+cg20253340	0.7021152
+cg21870274	0.6991756
+cg03130891	0.1052225
+cg24335620	0.7919579
+cg16162899	0.9101356
+cg17149495	0.8618748
+cg22802167	0.9121271
+cg24669183	0.7993591
+cg17308840	0.3849772
+cg17866181	0.912442
+cg24159721	0.1728329
+cg15174812	0.1546934
+cg08477687	0.3376558
+cg00034556	0.2485308
+cg00645010	0.1155935
+!sample_table_end
+^SAMPLE = GSM989843
+!Sample_title = age 68y 1017
+!Sample_geo_accession = GSM989843
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1017
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 68
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: M
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8152421
+cg14008030	0.5210073
+cg12045430	0.07381416
+cg20826792	0.2180234
+cg00381604	0.03602947
+cg20253340	0.543914
+cg21870274	0.7125858
+cg03130891	0.1549065
+cg24335620	0.6686836
+cg16162899	0.8871706
+cg17149495	0.8688074
+cg22802167	0.9091368
+cg24669183	0.8107142
+cg17308840	0.3517966
+cg17866181	0.9312484
+cg24159721	0.1835759
+cg15174812	0.1313364
+cg08477687	0.2202581
+cg00034556	0.2034793
+cg00645010	0.1158753
+!sample_table_end
+^SAMPLE = GSM989844
+!Sample_title = age 80y 1018
+!Sample_geo_accession = GSM989844
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1018
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 80
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: M
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8252513
+cg14008030	0.4638137
+cg12045430	0.05807319
+cg20826792	0.2070376
+cg00381604	0.03848514
+cg20253340	0.5768214
+cg21870274	0.7905957
+cg03130891	0.01349145
+cg24335620	0.74978
+cg16162899	0.8931795
+cg17149495	0.8747153
+cg22802167	0.9102171
+cg24669183	0.8214398
+cg17308840	0.4324847
+cg17866181	0.9433193
+cg24159721	0.1929054
+cg15174812	0.2328814
+cg08477687	0.5139835
+cg00034556	0.2984511
+cg00645010	0.182368
+!sample_table_end
+^SAMPLE = GSM989845
+!Sample_title = age 92y 1019
+!Sample_geo_accession = GSM989845
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1019
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 92
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8360401
+cg14008030	0.4948255
+cg12045430	0.08536
+cg20826792	0.232944
+cg00381604	0.04634903
+cg20253340	0.5722639
+cg21870274	0.7508653
+cg03130891	0.1630331
+cg24335620	0.7371876
+cg16162899	0.9079357
+cg17149495	0.8398852
+cg22802167	0.908834
+cg24669183	0.76271
+cg17308840	0.380401
+cg17866181	0.8908138
+cg24159721	0.1819165
+cg15174812	0.2137738
+cg08477687	0.3814076
+cg00034556	0.267245
+cg00645010	0.1566578
+!sample_table_end
+^SAMPLE = GSM989846
+!Sample_title = age 60y 1020
+!Sample_geo_accession = GSM989846
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1020
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 60
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fragmented and hybridised to Illumina Infinium Human Methylation450 Beadchip using standard Illumina protocol
+!Sample_scan_protocol = Arrays were imaged using BeadArray Reader using standard recommended Illumina scanner setting
+!Sample_description = whole blood
+!Sample_data_processing = BeadStudio software v3.2
+!Sample_platform_id = GPL13534
+!Sample_contact_name = Justin,,Guinney
+!Sample_contact_email = justin.guinney@sagebase.org
+!Sample_contact_institute = Sage Bionetworks
+!Sample_contact_address = 2606 E Roy St
+!Sample_contact_city = Seattle
+!Sample_contact_state = WA
+!Sample_contact_zip/postal_code = 98110
+!Sample_contact_country = USA
+!Sample_supplementary_file = NONE
+!Sample_series_id = GSE40279
+!Sample_data_row_count = 473034
+#ID_REF = 
+#VALUE = Average Beta
+!sample_table_begin
+ID_REF	VALUE
+cg13869341	0.8560327
+cg14008030	0.4804259
+cg12045430	0.0734451
+cg20826792	0.2264932
+cg00381604	0.03016296
+cg20253340	0.4916839
+cg21870274	0.7605024
+cg03130891	0.04437059
+cg24335620	0.7018269
+cg16162899	0.8975661
+cg17149495	0.7732475
+cg22802167	0.8869016
+cg24669183	0.828001
+cg17308840	0.363258
+cg17866181	0.9226482
+cg24159721	0.16468
+cg15174812	0.1381943
+cg08477687	0.05254882
+cg00034556	0.1350143
+cg00645010	0.07576722
+!sample_table_end
+^SAMPLE = GSM989847
+!Sample_title = age 79y 1021
+!Sample_geo_accession = GSM989847
+!Sample_status = Public on Nov 21 2012
+!Sample_submission_date = Aug 21 2012
+!Sample_last_update_date = Nov 21 2012
+!Sample_type = genomic
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = X1021
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = age (y): 79
+!Sample_characteristics_ch1 = source: UCSD
+!Sample_characteristics_ch1 = plate: 1
+!Sample_characteristics_ch1 = gender: F
+!Sample_characteristics_ch1 = ethnicity: Caucasian - European
+!Sample_characteristics_ch1 = tissue: whole blood
+!Sample_molecule_ch1 = genomic DNA
+!Sample_extract_protocol_ch1 = genomic DNA was extracted and purified Qiagen FlexiGene DNA kit
+!Sample_label_ch1 = Cy5 and Cy3
+!Sample_label_protocol_ch1 = Standard Illumina Protocol
+!Sample_hyb_protocol = bisulphite converted DNA was amplified, fr
